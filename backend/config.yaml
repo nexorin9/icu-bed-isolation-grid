@@ -1,0 +1,24 @@
+# ICU 床位隔离战棋格 - 配置文件
+# Configuration for ICU Bed Isolation Grid
+
+# 服务器配置
+server:
+  port: 8080              # API 服务端口
+  host: "0.0.0.0"         # 监听地址
+  read_timeout: 30        # 读取超时（秒）
+  write_timeout: 30       # 写入超时（秒）
+
+# 数据库配置
+database:
+  type: "sqlite"          # 数据库类型（sqlite）
+  path: "./data/icu_grid.db"  # 数据库文件路径
+
+# 网格配置
+grid:
+  default_rows: 6         # 默认行数
+  default_cols: 8         # 默认列数
+
+# 日志配置
+logging:
+  level: "info"           # 日志级别：debug, info, warn, error
+  format: "json"          # 日志格式：json, text

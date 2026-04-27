@@ -1,0 +1,120 @@
+{
+  "patients": [
+    {
+      "id": "P001",
+      "name": "张三",
+      "gender": "M",
+      "age": 65,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["MRSA"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "MRSA 确诊患者，入院第3天"
+    },
+    {
+      "id": "P002",
+      "name": "李四",
+      "gender": "F",
+      "age": 58,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "suppressed",
+      "isolationLevel": 1,
+      "notes": "免疫抑制患者（化疗中），需远离感染源"
+    },
+    {
+      "id": "P003",
+      "name": "王五",
+      "gender": "M",
+      "age": 72,
+      "infectionStatus": "suspected",
+      "infectionTypes": ["VRE"],
+      "immuneStatus": "normal",
+      "isolationLevel": 1,
+      "notes": "疑似 VRE 感染，等待培养结果"
+    },
+    {
+      "id": "P004",
+      "name": "赵六",
+      "gender": "M",
+      "age": 45,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["CRE"],
+      "immuneStatus": "normal",
+      "isolationLevel": 3,
+      "notes": "CRE 确诊患者，需要严格隔离"
+    },
+    {
+      "id": "P005",
+      "name": "钱七",
+      "gender": "F",
+      "age": 38,
+      "infectionStatus": "colonized",
+      "infectionTypes": ["ESBL"],
+      "immuneStatus": "normal",
+      "isolationLevel": 1,
+      "notes": "ESBL 定植患者，无症状"
+    },
+    {
+      "id": "P006",
+      "name": "孙八",
+      "gender": "M",
+      "age": 55,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["CDiff"],
+      "immuneStatus": "compromised",
+      "isolationLevel": 3,
+      "notes": "艰难梭菌感染，免疫缺陷，需单独隔离"
+    },
+    {
+      "id": "P007",
+      "name": "周九",
+      "gender": "F",
+      "age": 42,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "normal",
+      "isolationLevel": 0,
+      "notes": "术后观察，无感染"
+    },
+    {
+      "id": "P008",
+      "name": "吴十",
+      "gender": "M",
+      "age": 68,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["MDR"],
+      "immuneStatus": "suppressed",
+      "isolationLevel": 3,
+      "notes": "多重耐药菌感染，免疫抑制"
+    },
+    {
+      "id": "P009",
+      "name": "郑十一",
+      "gender": "M",
+      "age": 50,
+      "infectionStatus": "cleared",
+      "infectionTypes": [],
+      "immuneStatus": "normal",
+      "isolationLevel": 0,
+      "notes": "感染已清除，可解除隔离"
+    },
+    {
+      "id": "P010",
+      "name": "王十二",
+      "gender": "F",
+      "age": 35,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "compromised",
+      "isolationLevel": 1,
+      "notes": "免疫缺陷患者（器官移植），需远离感染源"
+    }
+  ],
+  "metadata": {
+    "description": "ICU 示例患者数据，包含各种感染状态和免疫状态的患者",
+    "version": "1.0",
+    "createdAt": "2026-04-27",
+    "author": "ICU Bed Isolation Grid System"
+  }
+}

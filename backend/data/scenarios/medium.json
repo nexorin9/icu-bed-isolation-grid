@@ -1,0 +1,138 @@
+{
+  "id": "medium",
+  "name": "中级隔离实践",
+  "description": "ICU 有 5x6 个床位，已安排 4 位患者。需要处理新入院的多重耐药菌患者，同时确保现有患者安全。",
+  "difficulty": "medium",
+  "gridConfig": {
+    "rows": 5,
+    "cols": 6,
+    "zoneLabels": ["A", "B", "C", "D", "E"]
+  },
+  "patients": [
+    {
+      "id": "P001",
+      "name": "孙伟",
+      "gender": "M",
+      "age": 70,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["MRSA"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "MRSA 确诊"
+    },
+    {
+      "id": "P002",
+      "name": "钱芳",
+      "gender": "F",
+      "age": 52,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "suppressed",
+      "isolationLevel": 1,
+      "notes": "免疫抑制（自身免疫病）"
+    },
+    {
+      "id": "P003",
+      "name": "郑强",
+      "gender": "M",
+      "age": 65,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["VRE"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "VRE 确诊"
+    },
+    {
+      "id": "P004",
+      "name": "冯丽",
+      "gender": "F",
+      "age": 48,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "normal",
+      "isolationLevel": 0,
+      "notes": "普通患者，待出院"
+    },
+    {
+      "id": "P005",
+      "name": "蒋明",
+      "gender": "M",
+      "age": 58,
+      "infectionStatus": "suspected",
+      "infectionTypes": ["CRE"],
+      "immuneStatus": "compromised",
+      "isolationLevel": 3,
+      "notes": "疑似 CRE，免疫缺陷"
+    },
+    {
+      "id": "P006",
+      "name": "沈红",
+      "gender": "F",
+      "age": 42,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["CDiff"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "艰难梭菌感染"
+    }
+  ],
+  "assignments": [
+    {
+      "patientId": "P001",
+      "bedId": "A01"
+    },
+    {
+      "patientId": "P002",
+      "bedId": "B02"
+    },
+    {
+      "patientId": "P003",
+      "bedId": "C01"
+    },
+    {
+      "patientId": "P004",
+      "bedId": "D03"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "OBJ001",
+      "description": "将疑似 CRE 患者（蒋明）分配到合适床位",
+      "type": "specific_assignment",
+      "target": "",
+      "points": 30,
+      "optional": false
+    },
+    {
+      "id": "OBJ002",
+      "description": "将艰难梭菌患者（沈红）分配到合适床位",
+      "type": "specific_assignment",
+      "target": "",
+      "points": 25,
+      "optional": false
+    },
+    {
+      "id": "OBJ003",
+      "description": "最终无隔离冲突",
+      "type": "no_conflicts",
+      "target": "",
+      "points": 30,
+      "optional": false
+    },
+    {
+      "id": "OBJ004",
+      "description": "在 7 分钟内完成",
+      "type": "time_limit",
+      "target": "420",
+      "points": 15,
+      "optional": true
+    }
+  ],
+  "timeLimit": 720,
+  "metadata": {
+    "author": "ICU Training System",
+    "version": "1.0",
+    "tags": ["中级", "MRSA", "VRE", "CRE", "CDiff", "免疫抑制"],
+    "hint": "艰难梭菌患者周围 1 格不能有任何患者"
+  }
+}

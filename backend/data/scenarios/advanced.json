@@ -1,0 +1,169 @@
+{
+  "id": "advanced",
+  "name": "高级隔离挑战",
+  "description": "复杂场景：ICU 有 6x8 个床位，已有多位感染患者。需要重新安排床位，解决现有冲突，并接纳新患者。考验对多种耐药菌隔离规则的掌握。",
+  "difficulty": "hard",
+  "gridConfig": {
+    "rows": 6,
+    "cols": 8,
+    "zoneLabels": ["A", "B", "C", "D", "E", "F"]
+  },
+  "patients": [
+    {
+      "id": "P001",
+      "name": "陈大明",
+      "gender": "M",
+      "age": 68,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["MRSA", "ESBL"],
+      "immuneStatus": "suppressed",
+      "isolationLevel": 3,
+      "notes": "MRSA+ESBL 双重感染，免疫抑制"
+    },
+    {
+      "id": "P002",
+      "name": "刘芳",
+      "gender": "F",
+      "age": 55,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["VRE"],
+      "immuneStatus": "compromised",
+      "isolationLevel": 2,
+      "notes": "VRE 感染，免疫缺陷"
+    },
+    {
+      "id": "P003",
+      "name": "王建国",
+      "gender": "M",
+      "age": 72,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["CRE"],
+      "immuneStatus": "normal",
+      "isolationLevel": 3,
+      "notes": "CRE 感染，需要严格隔离"
+    },
+    {
+      "id": "P004",
+      "name": "张秀英",
+      "gender": "F",
+      "age": 60,
+      "infectionStatus": "colonized",
+      "infectionTypes": ["CDiff"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "艰难梭菌定植"
+    },
+    {
+      "id": "P005",
+      "name": "李明辉",
+      "gender": "M",
+      "age": 45,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "suppressed",
+      "isolationLevel": 1,
+      "notes": "免疫抑制患者（器官移植后）"
+    },
+    {
+      "id": "P006",
+      "name": "赵小红",
+      "gender": "F",
+      "age": 38,
+      "infectionStatus": "suspected",
+      "infectionTypes": ["MDR"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "疑似多重耐药菌感染"
+    },
+    {
+      "id": "P007",
+      "name": "周强",
+      "gender": "M",
+      "age": 50,
+      "infectionStatus": "none",
+      "infectionTypes": [],
+      "immuneStatus": "compromised",
+      "isolationLevel": 1,
+      "notes": "免疫缺陷患者（HIV）"
+    },
+    {
+      "id": "P008",
+      "name": "吴美丽",
+      "gender": "F",
+      "age": 62,
+      "infectionStatus": "confirmed",
+      "infectionTypes": ["ESBL"],
+      "immuneStatus": "normal",
+      "isolationLevel": 2,
+      "notes": "ESBL 确诊"
+    }
+  ],
+  "assignments": [
+    {
+      "patientId": "P001",
+      "bedId": "A01"
+    },
+    {
+      "patientId": "P002",
+      "bedId": "A02"
+    },
+    {
+      "patientId": "P003",
+      "bedId": "B01"
+    },
+    {
+      "patientId": "P004",
+      "bedId": "C03"
+    },
+    {
+      "patientId": "P005",
+      "bedId": "B02"
+    },
+    {
+      "patientId": "P006",
+      "bedId": "D01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "OBJ001",
+      "description": "解决所有现有隔离冲突",
+      "type": "no_conflicts",
+      "target": "",
+      "points": 40,
+      "optional": false
+    },
+    {
+      "id": "OBJ002",
+      "description": "将免疫缺陷患者（周强）分配到安全床位",
+      "type": "specific_assignment",
+      "target": "",
+      "points": 25,
+      "optional": false
+    },
+    {
+      "id": "OBJ003",
+      "description": "将 ESBL 患者（吴美丽）分配到合适床位",
+      "type": "specific_assignment",
+      "target": "",
+      "points": 25,
+      "optional": false
+    },
+    {
+      "id": "OBJ004",
+      "description": "在 10 分钟内完成所有目标",
+      "type": "time_limit",
+      "target": "600",
+      "points": 10,
+      "optional": true
+    }
+  ],
+  "timeLimit": 900,
+  "metadata": {
+    "author": "ICU Training System",
+    "version": "1.0",
+    "tags": ["高级", "多重耐药", "MRSA", "VRE", "CRE", "CDiff", "ESBL", "免疫抑制"],
+    "initialConflicts": 3,
+    "hint": "注意：MRSA 和 VRE 患者不能相邻，免疫抑制患者需要远离感染患者"
+  }
+}

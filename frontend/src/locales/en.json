@@ -1,0 +1,259 @@
+{
+  "app": {
+    "title": "ICU Bed Isolation Grid",
+    "titleWithScenario": "ICU Bed Isolation Grid - {{scenario}}",
+    "trainingMode": "Training Mode"
+  },
+  "navigation": {
+    "beds": "Beds",
+    "patients": "Patients",
+    "rules": "Rules",
+    "training": "Training",
+    "settings": "Settings",
+    "bedDetail": "Bed Details",
+    "patientManagement": "Patient Management",
+    "ruleManagement": "Rule Management",
+    "trainingModeTitle": "Training Mode",
+    "settingsTitle": "Settings"
+  },
+  "bed": {
+    "status": {
+      "empty": "Empty",
+      "occupied": "Occupied",
+      "reserved": "Reserved",
+      "cleaning": "Cleaning",
+      "maintenance": "Maintenance",
+      "blocked": "Blocked"
+    },
+    "detail": {
+      "title": "Bed {{id}}",
+      "basicInfo": "Basic Information",
+      "position": "Position",
+      "rowCol": "Row {{row}}, Column {{col}}",
+      "statusLabel": "Status",
+      "zone": "Zone",
+      "notes": "Notes",
+      "patientInfo": "Patient Information",
+      "noPatient": "No patient in this bed",
+      "assignPatient": "Assign Patient",
+      "createPatient": "Create Patient",
+      "removePatient": "Remove Patient",
+      "conflictCount": "Constraint Conflicts ({{count}})",
+      "noConflicts": "No Constraint Conflicts",
+      "selectBedPrompt": "Please select a bed to view details",
+      "clickBedPrompt": "Click a bed to view details"
+    },
+    "dialog": {
+      "assignTitle": "Assign Patient to Bed {{id}}",
+      "selectPatient": "Select Patient",
+      "noUnassignedPatients": "No unassigned patients available, please create a new patient first",
+      "confirmAssign": "Confirm Assignment",
+      "createAndAssignTitle": "Create New Patient and Assign to Bed {{id}}",
+      "createAndAssign": "Create and Assign"
+    }
+  },
+  "patient": {
+    "infectionStatus": {
+      "none": "No Infection",
+      "suspected": "Suspected Infection",
+      "confirmed": "Confirmed Infection",
+      "cleared": "Cleared",
+      "colonized": "Colonized"
+    },
+    "immuneStatus": {
+      "normal": "Normal Immune Function",
+      "suppressed": "Immune Suppressed",
+      "compromised": "Immune Compromised"
+    },
+    "panel": {
+      "title": "Patient Management",
+      "newPatient": "New Patient",
+      "searchPlaceholder": "Search patients...",
+      "infectionFilter": "Infection Status",
+      "immuneFilter": "Immune Status",
+      "all": "All",
+      "dragHint": "Unassigned patients can be dragged to empty beds",
+      "noPatients": "No patient data",
+      "noMatchingPatients": "No matching patients found",
+      "statistics": {
+        "infected": "Infected",
+        "immuneSuppressed": "Immune Suppressed",
+        "unassigned": "Unassigned"
+      },
+      "bedInfo": {
+        "unassigned": "Not assigned",
+        "assigned": "Bed {{bedId}}"
+      }
+    },
+    "dialog": {
+      "createTitle": "Create New Patient",
+      "editTitle": "Edit Patient Information",
+      "deleteTitle": "Confirm Delete",
+      "nameLabel": "Patient Name",
+      "infectionLabel": "Infection Status",
+      "immuneLabel": "Immune Status",
+      "cancel": "Cancel",
+      "create": "Create",
+      "save": "Save",
+      "delete": "Delete",
+      "deleteConfirm": "Are you sure you want to delete patient {{name}} ({{id}})?",
+      "deleteWarning": "This patient is assigned to bed {{bedId}}. Deleting will automatically remove the bed association.",
+      "createError": "Failed to create patient",
+      "updateError": "Failed to update patient information",
+      "deleteError": "Failed to delete patient",
+      "assignError": "Failed to assign patient",
+      "removeError": "Failed to remove patient",
+      "createAndAssignError": "Failed to create and assign patient"
+    }
+  },
+  "rule": {
+    "panel": {
+      "title": "Rule Management",
+      "newRule": "New Rule",
+      "noRules": "No rule data",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "detail": {
+      "name": "Rule Name",
+      "condition": "Condition",
+      "range": "Constraint Range",
+      "description": "Description"
+    }
+  },
+  "conflict": {
+    "severity": {
+      "high": "High Risk",
+      "medium": "Medium Risk",
+      "low": "Low Risk"
+    }
+  },
+  "alert": {
+    "title": "Alerts",
+    "noAlerts": "No active alerts",
+    "dismiss": "Dismiss",
+    "soundEnabled": "Sound Alert Enabled"
+  },
+  "training": {
+    "scenario": {
+      "title": "Scenario Selection",
+      "load": "Load Scenario",
+      "reset": "Reset",
+      "start": "Start Training",
+      "stop": "Stop Training",
+      "difficulty": "Difficulty",
+      "objective": "Objective"
+    },
+    "score": {
+      "title": "Training Score",
+      "currentScore": "Current Score",
+      "history": "Operation History",
+      "feedback": "Feedback",
+      "summary": "Training Summary",
+      "correctAssignments": "Correct Assignments",
+      "conflictAvoided": "Conflicts Avoided",
+      "mistakes": "Mistakes"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "saved": "Settings saved",
+    "theme": {
+      "title": "Theme Settings",
+      "light": "Light Mode",
+      "dark": "Dark Mode",
+      "lightDescription": "Currently using light theme, suitable for daytime use",
+      "darkDescription": "Currently using dark theme, suitable for nighttime use"
+    },
+    "notification": {
+      "title": "Notification Settings",
+      "soundEnabled": "Enable Sound Alerts",
+      "autoRefresh": "Auto Refresh Data",
+      "refreshInterval": "Refresh Interval: {{seconds}} seconds"
+    },
+    "display": {
+      "title": "Display Settings",
+      "language": "Language",
+      "chinese": "Chinese",
+      "english": "English"
+    },
+    "grid": {
+      "title": "Grid Configuration",
+      "rows": "Rows",
+      "cols": "Columns",
+      "currentGrid": "Current Grid: {{rows}} × {{cols}} = {{total}} beds"
+    },
+    "auditLog": {
+      "title": "Operation Logs"
+    },
+    "actions": {
+      "save": "Save Settings",
+      "reset": "Reset to Default"
+    }
+  },
+  "export": {
+    "title": "Export Data",
+    "json": "Export as JSON",
+    "csv": "Export as CSV",
+    "pdf": "Export as PDF Report",
+    "success": "Export successful",
+    "error": "Export failed"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "clearFilters": "Clear Filters",
+    "noData": "No data",
+    "retry": "Retry",
+    "mobileNavHint": "Please click the bottom navigation to view {{page}}"
+  },
+  "mobile": {
+    "bottomNav": {
+      "beds": "Beds",
+      "patients": "Patients",
+      "rules": "Rules",
+      "training": "Training",
+      "settings": "Settings"
+    }
+  },
+  "shortcuts": {
+    "title": "Keyboard Shortcuts",
+    "group": {
+      "view": "View Controls",
+      "selection": "Selection Controls",
+      "navigation": "Navigation",
+      "beds": "Bed Operations"
+    },
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "resetView": "Reset View",
+    "resetZoom": "Reset Zoom",
+    "cancelSelection": "Cancel Selection",
+    "navigateUp": "Navigate Up",
+    "navigateDown": "Navigate Down",
+    "navigateLeft": "Navigate Left",
+    "navigateRight": "Navigate Right",
+    "nextTab": "Next Tab",
+    "prevTab": "Previous Tab",
+    "toggleDrawer": "Toggle Sidebar",
+    "showHelp": "Show Keyboard Shortcuts",
+    "selectBedByNumber": "Select Bed by Number",
+    "saveRules": "Save Rules",
+    "goToBeds": "Go to Beds Page",
+    "goToPatients": "Go to Patients Page",
+    "goToRules": "Go to Rules Page",
+    "goToTraining": "Go to Training Page",
+    "goToSettings": "Go to Settings Page"
+  }
+}

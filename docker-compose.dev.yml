@@ -1,0 +1,48 @@
+# Development docker-compose with volume mounts for hot reload
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: icu-backend-dev
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./backend/data:/app/data
+      - ./backend/config.yaml:/app/config.yaml:ro
+    environment:
+      - PORT=8080
+      - HOST=0.0.0.0
+      - GRID_ROWS=6
+      - GRID_COLS=8
+      - LOG_LEVEL=debug
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    networks:
+      - icu-network
+
+  frontend:
+    image: node:20-alpine
+    container_name: icu-frontend-dev
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - icu-network
+
+networks:
+  icu-network:
+    driver: bridge

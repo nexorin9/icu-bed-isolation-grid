@@ -1,0 +1,128 @@
+{
+  "rules": [
+    {
+      "id": "RULE001",
+      "name": "MRSA患者距离约束",
+      "description": "MRSA（耐甲氧西林金黄色葡萄球菌）确诊患者周围2格内不能有免疫抑制患者",
+      "type": "distance",
+      "condition": {
+        "infectionType": "MRSA",
+        "infectionStatus": "confirmed",
+        "minDistance": 2
+      },
+      "target": {
+        "immuneStatus": "suppressed"
+      },
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "RULE002",
+      "name": "VRE患者距离约束",
+      "description": "VRE（耐万古霉素肠球菌）确诊患者周围2格内不能有免疫缺陷患者",
+      "type": "distance",
+      "condition": {
+        "infectionType": "VRE",
+        "infectionStatus": "confirmed",
+        "minDistance": 2
+      },
+      "target": {
+        "immuneStatus": "compromised"
+      },
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "RULE003",
+      "name": "CRE患者相邻约束",
+      "description": "CRE（耐碳青霉烯肠杆菌）患者不能与其他感染患者相邻",
+      "type": "adjacency",
+      "condition": {
+        "infectionType": "CRE",
+        "infectionStatus": "confirmed",
+        "minDistance": 1
+      },
+      "target": {
+        "infectionStatus": "confirmed"
+      },
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "id": "RULE004",
+      "name": "艰难梭菌排他约束",
+      "description": "艰难梭菌（CDiff）确诊患者需要单独隔离，周围1格内不能有任何其他患者",
+      "type": "exclusive",
+      "condition": {
+        "infectionType": "CDiff",
+        "infectionStatus": "confirmed",
+        "minDistance": 1
+      },
+      "target": {},
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "RULE005",
+      "name": "多重耐药患者距离约束",
+      "description": "多重耐药菌（MDR）患者周围1格内不能有免疫抑制或免疫缺陷患者",
+      "type": "distance",
+      "condition": {
+        "infectionType": "MDR",
+        "infectionStatus": "confirmed",
+        "minDistance": 1
+      },
+      "target": {
+        "immuneStatus": "suppressed"
+      },
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "RULE006",
+      "name": "疑似感染患者相邻约束",
+      "description": "疑似感染患者不能与确诊感染患者相邻",
+      "type": "adjacency",
+      "condition": {
+        "infectionStatus": "suspected",
+        "minDistance": 1
+      },
+      "target": {
+        "infectionStatus": "confirmed"
+      },
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "RULE007",
+      "name": "ESBL患者距离约束",
+      "description": "ESBL（超广谱β-内酰胺酶）患者周围1格内不能有免疫抑制患者",
+      "type": "distance",
+      "condition": {
+        "infectionType": "ESBL",
+        "infectionStatus": "confirmed",
+        "minDistance": 1
+      },
+      "target": {
+        "immuneStatus": "suppressed"
+      },
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "RULE008",
+      "name": "感染定植患者相邻约束",
+      "description": "感染定植状态患者不能与免疫缺陷患者相邻",
+      "type": "adjacency",
+      "condition": {
+        "infectionStatus": "colonized",
+        "minDistance": 1
+      },
+      "target": {
+        "immuneStatus": "compromised"
+      },
+      "priority": 6,
+      "enabled": true
+    }
+  ]
+}

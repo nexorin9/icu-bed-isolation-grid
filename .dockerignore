@@ -1,0 +1,45 @@
+# Backend
+backend/server.exe
+backend/server.exe~
+backend/server
+backend/test-output.log
+backend/*.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Data
+data/*.db
+data/*.log
+
+# Git
+.git/
+.gitignore
+
+# Docker (prevent recursive)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Test files
+**/*_test.go
+**/*.test.ts
+**/*.test.tsx
+tests/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,439 @@
+{
+  "gridConfig": {
+    "rows": 6,
+    "cols": 8,
+    "zoneLabels": ["A", "B", "C", "D", "E", "F"]
+  },
+  "beds": [
+    {
+      "id": "A01",
+      "row": 0,
+      "col": 0,
+      "status": "occupied",
+      "zone": "A",
+      "notes": "靠窗位置，通风良好"
+    },
+    {
+      "id": "A02",
+      "row": 0,
+      "col": 1,
+      "status": "empty",
+      "zone": "A",
+      "notes": ""
+    },
+    {
+      "id": "A03",
+      "row": 0,
+      "col": 2,
+      "status": "cleaning",
+      "zone": "A",
+      "notes": "消毒中，预计30分钟后可用"
+    },
+    {
+      "id": "A04",
+      "row": 0,
+      "col": 3,
+      "status": "empty",
+      "zone": "A",
+      "notes": ""
+    },
+    {
+      "id": "A05",
+      "row": 0,
+      "col": 4,
+      "status": "occupied",
+      "zone": "A",
+      "notes": "靠近护士站"
+    },
+    {
+      "id": "A06",
+      "row": 0,
+      "col": 5,
+      "status": "empty",
+      "zone": "A",
+      "notes": ""
+    },
+    {
+      "id": "A07",
+      "row": 0,
+      "col": 6,
+      "status": "reserved",
+      "zone": "A",
+      "notes": "预留给急诊转入患者"
+    },
+    {
+      "id": "A08",
+      "row": 0,
+      "col": 7,
+      "status": "empty",
+      "zone": "A",
+      "notes": ""
+    },
+    {
+      "id": "B01",
+      "row": 1,
+      "col": 0,
+      "status": "occupied",
+      "zone": "B",
+      "notes": "隔离区入口"
+    },
+    {
+      "id": "B02",
+      "row": 1,
+      "col": 1,
+      "status": "blocked",
+      "zone": "B",
+      "notes": "设备故障，暂停使用"
+    },
+    {
+      "id": "B03",
+      "row": 1,
+      "col": 2,
+      "status": "empty",
+      "zone": "B",
+      "notes": ""
+    },
+    {
+      "id": "B04",
+      "row": 1,
+      "col": 3,
+      "status": "occupied",
+      "zone": "B",
+      "notes": ""
+    },
+    {
+      "id": "B05",
+      "row": 1,
+      "col": 4,
+      "status": "empty",
+      "zone": "B",
+      "notes": ""
+    },
+    {
+      "id": "B06",
+      "row": 1,
+      "col": 5,
+      "status": "empty",
+      "zone": "B",
+      "notes": ""
+    },
+    {
+      "id": "B07",
+      "row": 1,
+      "col": 6,
+      "status": "empty",
+      "zone": "B",
+      "notes": ""
+    },
+    {
+      "id": "B08",
+      "row": 1,
+      "col": 7,
+      "status": "occupied",
+      "zone": "B",
+      "notes": ""
+    },
+    {
+      "id": "C01",
+      "row": 2,
+      "col": 0,
+      "status": "empty",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C02",
+      "row": 2,
+      "col": 1,
+      "status": "occupied",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C03",
+      "row": 2,
+      "col": 2,
+      "status": "empty",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C04",
+      "row": 2,
+      "col": 3,
+      "status": "empty",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C05",
+      "row": 2,
+      "col": 4,
+      "status": "empty",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C06",
+      "row": 2,
+      "col": 5,
+      "status": "occupied",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C07",
+      "row": 2,
+      "col": 6,
+      "status": "empty",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "C08",
+      "row": 2,
+      "col": 7,
+      "status": "empty",
+      "zone": "C",
+      "notes": ""
+    },
+    {
+      "id": "D01",
+      "row": 3,
+      "col": 0,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D02",
+      "row": 3,
+      "col": 1,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D03",
+      "row": 3,
+      "col": 2,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D04",
+      "row": 3,
+      "col": 3,
+      "status": "occupied",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D05",
+      "row": 3,
+      "col": 4,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D06",
+      "row": 3,
+      "col": 5,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D07",
+      "row": 3,
+      "col": 6,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "D08",
+      "row": 3,
+      "col": 7,
+      "status": "empty",
+      "zone": "D",
+      "notes": ""
+    },
+    {
+      "id": "E01",
+      "row": 4,
+      "col": 0,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E02",
+      "row": 4,
+      "col": 1,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E03",
+      "row": 4,
+      "col": 2,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E04",
+      "row": 4,
+      "col": 3,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E05",
+      "row": 4,
+      "col": 4,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E06",
+      "row": 4,
+      "col": 5,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E07",
+      "row": 4,
+      "col": 6,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "E08",
+      "row": 4,
+      "col": 7,
+      "status": "empty",
+      "zone": "E",
+      "notes": ""
+    },
+    {
+      "id": "F01",
+      "row": 5,
+      "col": 0,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F02",
+      "row": 5,
+      "col": 1,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F03",
+      "row": 5,
+      "col": 2,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F04",
+      "row": 5,
+      "col": 3,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F05",
+      "row": 5,
+      "col": 4,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F06",
+      "row": 5,
+      "col": 5,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F07",
+      "row": 5,
+      "col": 6,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    },
+    {
+      "id": "F08",
+      "row": 5,
+      "col": 7,
+      "status": "empty",
+      "zone": "F",
+      "notes": ""
+    }
+  ],
+  "initialAssignments": [
+    {
+      "bedId": "A01",
+      "patientId": "P001"
+    },
+    {
+      "bedId": "A05",
+      "patientId": "P002"
+    },
+    {
+      "bedId": "B01",
+      "patientId": "P003"
+    },
+    {
+      "bedId": "B04",
+      "patientId": "P004"
+    },
+    {
+      "bedId": "C02",
+      "patientId": "P005"
+    },
+    {
+      "bedId": "C06",
+      "patientId": "P006"
+    },
+    {
+      "bedId": "B08",
+      "patientId": "P007"
+    },
+    {
+      "bedId": "D04",
+      "patientId": "P008"
+    }
+  ],
+  "metadata": {
+    "description": "ICU 示例床位配置，6x8 网格（48 床位），包含初始患者分配",
+    "version": "1.0",
+    "createdAt": "2026-04-27",
+    "author": "ICU Bed Isolation Grid System",
+    "totalBeds": 48,
+    "occupiedBeds": 8,
+    "emptyBeds": 37,
+    "cleaningBeds": 1,
+    "reservedBeds": 1,
+    "blockedBeds": 1
+  }
+}

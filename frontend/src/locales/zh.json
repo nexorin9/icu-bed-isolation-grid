@@ -1,0 +1,259 @@
+{
+  "app": {
+    "title": "ICU 床位隔离战棋格",
+    "titleWithScenario": "ICU 床位隔离战棋格 - {{scenario}}",
+    "trainingMode": "培训模式"
+  },
+  "navigation": {
+    "beds": "床位",
+    "patients": "患者",
+    "rules": "规则",
+    "training": "培训",
+    "settings": "设置",
+    "bedDetail": "床位详情",
+    "patientManagement": "患者管理",
+    "ruleManagement": "规则管理",
+    "trainingModeTitle": "培训模式",
+    "settingsTitle": "设置"
+  },
+  "bed": {
+    "status": {
+      "empty": "空床位",
+      "occupied": "已占用",
+      "reserved": "预留",
+      "cleaning": "清洁中",
+      "maintenance": "维护中",
+      "blocked": "已封锁"
+    },
+    "detail": {
+      "title": "床位 {{id}}",
+      "basicInfo": "基本信息",
+      "position": "位置",
+      "rowCol": "第 {{row}} 行，第 {{col}} 列",
+      "statusLabel": "状态",
+      "zone": "区域",
+      "notes": "备注",
+      "patientInfo": "患者信息",
+      "noPatient": "该床位暂无患者",
+      "assignPatient": "分配患者",
+      "createPatient": "新建患者",
+      "removePatient": "移除患者",
+      "conflictCount": "约束冲突 ({{count}})",
+      "noConflicts": "无约束冲突",
+      "selectBedPrompt": "请选择一个床位查看详情",
+      "clickBedPrompt": "点击床位查看详情"
+    },
+    "dialog": {
+      "assignTitle": "分配患者到床位 {{id}}",
+      "selectPatient": "选择患者",
+      "noUnassignedPatients": "暂无未分配的患者，请先创建新患者",
+      "confirmAssign": "确认分配",
+      "createAndAssignTitle": "创建新患者并分配到床位 {{id}}",
+      "createAndAssign": "创建并分配"
+    }
+  },
+  "patient": {
+    "infectionStatus": {
+      "none": "无感染",
+      "suspected": "疑似感染",
+      "confirmed": "确诊感染",
+      "cleared": "已清除",
+      "colonized": "定植"
+    },
+    "immuneStatus": {
+      "normal": "免疫功能正常",
+      "suppressed": "免疫抑制",
+      "compromised": "免疫缺陷"
+    },
+    "panel": {
+      "title": "患者管理",
+      "newPatient": "新建患者",
+      "searchPlaceholder": "搜索患者...",
+      "infectionFilter": "感染状态",
+      "immuneFilter": "免疫状态",
+      "all": "全部",
+      "dragHint": "未分配床位的患者可拖拽到网格空床位",
+      "noPatients": "暂无患者数据",
+      "noMatchingPatients": "没有找到匹配的患者",
+      "statistics": {
+        "infected": "感染患者",
+        "immuneSuppressed": "免疫抑制",
+        "unassigned": "未分配"
+      },
+      "bedInfo": {
+        "unassigned": "未分配床位",
+        "assigned": "床位 {{bedId}}"
+      }
+    },
+    "dialog": {
+      "createTitle": "创建新患者",
+      "editTitle": "编辑患者信息",
+      "deleteTitle": "确认删除",
+      "nameLabel": "患者姓名",
+      "infectionLabel": "感染状态",
+      "immuneLabel": "免疫状态",
+      "cancel": "取消",
+      "create": "创建",
+      "save": "保存",
+      "delete": "删除",
+      "deleteConfirm": "确定要删除患者 {{name}} ({{id}}) 吗？",
+      "deleteWarning": "该患者已分配到床位 {{bedId}}，删除后将自动解除床位关联。",
+      "createError": "创建患者失败",
+      "updateError": "更新患者信息失败",
+      "deleteError": "删除患者失败",
+      "assignError": "分配患者失败",
+      "removeError": "移除患者失败",
+      "createAndAssignError": "创建并分配患者失败"
+    }
+  },
+  "rule": {
+    "panel": {
+      "title": "规则管理",
+      "newRule": "新建规则",
+      "noRules": "暂无规则数据",
+      "enabled": "已启用",
+      "disabled": "已禁用"
+    },
+    "detail": {
+      "name": "规则名称",
+      "condition": "条件",
+      "range": "约束范围",
+      "description": "描述"
+    }
+  },
+  "conflict": {
+    "severity": {
+      "high": "高风险",
+      "medium": "中风险",
+      "low": "低风险"
+    }
+  },
+  "alert": {
+    "title": "预警",
+    "noAlerts": "暂无活跃预警",
+    "dismiss": "忽略",
+    "soundEnabled": "声音提示已启用"
+  },
+  "training": {
+    "scenario": {
+      "title": "场景选择",
+      "load": "加载场景",
+      "reset": "重置",
+      "start": "开始培训",
+      "stop": "停止培训",
+      "difficulty": "难度",
+      "objective": "目标"
+    },
+    "score": {
+      "title": "培训评分",
+      "currentScore": "当前分数",
+      "history": "操作历史",
+      "feedback": "反馈",
+      "summary": "培训总结",
+      "correctAssignments": "正确分配",
+      "conflictAvoided": "避免冲突",
+      "mistakes": "错误"
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "saved": "设置已保存",
+    "theme": {
+      "title": "主题设置",
+      "light": "浅色模式",
+      "dark": "深色模式",
+      "lightDescription": "当前使用浅色主题，适合白天使用",
+      "darkDescription": "当前使用深色主题，适合夜间使用"
+    },
+    "notification": {
+      "title": "通知设置",
+      "soundEnabled": "启用声音提示",
+      "autoRefresh": "自动刷新数据",
+      "refreshInterval": "刷新间隔: {{seconds}} 秒"
+    },
+    "display": {
+      "title": "显示设置",
+      "language": "语言",
+      "chinese": "中文",
+      "english": "English"
+    },
+    "grid": {
+      "title": "网格配置",
+      "rows": "行数",
+      "cols": "列数",
+      "currentGrid": "当前网格: {{rows}} × {{cols}} = {{total}} 个床位"
+    },
+    "auditLog": {
+      "title": "操作日志"
+    },
+    "actions": {
+      "save": "保存设置",
+      "reset": "恢复默认"
+    }
+  },
+  "export": {
+    "title": "导出数据",
+    "json": "导出为 JSON",
+    "csv": "导出为 CSV",
+    "pdf": "导出为 PDF 报告",
+    "success": "导出成功",
+    "error": "导出失败"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "confirm": "确认",
+    "cancel": "取消",
+    "close": "关闭",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "create": "创建",
+    "search": "搜索",
+    "filter": "筛选",
+    "clear": "清除",
+    "clearFilters": "清除筛选",
+    "noData": "暂无数据",
+    "retry": "重试",
+    "mobileNavHint": "请点击底部导航查看{{page}}"
+  },
+  "mobile": {
+    "bottomNav": {
+      "beds": "床位",
+      "patients": "患者",
+      "rules": "规则",
+      "training": "培训",
+      "settings": "设置"
+    }
+  },
+  "shortcuts": {
+    "title": "键盘快捷键",
+    "group": {
+      "view": "视图控制",
+      "selection": "选择控制",
+      "navigation": "导航",
+      "beds": "床位操作"
+    },
+    "zoomIn": "放大网格",
+    "zoomOut": "缩小网格",
+    "resetView": "重置视图",
+    "resetZoom": "重置缩放",
+    "cancelSelection": "取消选择",
+    "navigateUp": "向上导航",
+    "navigateDown": "向下导航",
+    "navigateLeft": "向左导航",
+    "navigateRight": "向右导航",
+    "nextTab": "下一个标签页",
+    "prevTab": "上一个标签页",
+    "toggleDrawer": "切换侧边栏",
+    "showHelp": "显示快捷键帮助",
+    "selectBedByNumber": "按数字选择床位",
+    "saveRules": "保存规则",
+    "goToBeds": "跳转到床位页面",
+    "goToPatients": "跳转到患者页面",
+    "goToRules": "跳转到规则页面",
+    "goToTraining": "跳转到培训页面",
+    "goToSettings": "跳转到设置页面"
+  }
+}
